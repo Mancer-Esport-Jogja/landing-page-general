@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
+@theme {
+  --color-neon-red: #FF2E2E;
+  --color-deep-black: #050505;
+  --color-dim-gray: #1A1A1A;
+
+  --font-pixel: var(--font-pixel);
+  --font-sans: var(--font-sans);
+}
+
+/* 
+  In Tailwind v4, standard CSS variables are available as utilities?
+  Actually, @theme defines them. 
+*/
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --neon-red: #FF2E2E;
+  --deep-black: #050505;
+  --dim-gray: #1A1A1A;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  background: var(--deep-black);
+}
+
+@utility text-balance {
+  text-wrap: balance;
 }
