@@ -15,8 +15,8 @@ const features = [
         title: "FARM MODE",
         description: "Be the house. Provide liquidity to vaults and earn passive yield from option premiums.",
         icon: Coins,
-        className: "border-yellow-400/50",
-        iconColor: "text-yellow-400"
+        className: "border-neon-green/50",
+        iconColor: "text-neon-green"
     },
     {
         title: "Powered by Base",
@@ -55,7 +55,7 @@ export default function FeatureGrid() {
                 <div className="mb-16">
                     <h2 className="text-3xl md:text-5xl font-pixel mb-6 leading-tight">
                         DEFI OPTIONS. <br />
-                        <span className="text-neon-red">SIMPLIFIED.</span>
+                        <span className="text-neon-green uppercase">SIMPLIFIED.</span>
                     </h2>
                     <p className="text-gray-400 max-w-2xl text-lg font-mono">
                         Stop trading complex derivatives. Start playing the market.
