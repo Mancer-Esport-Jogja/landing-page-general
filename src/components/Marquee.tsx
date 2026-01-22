@@ -19,7 +19,7 @@ export const Marquee: React.FC<MarqueeProps> = ({
     return (
         <div className={`flex overflow-hidden whitespace-nowrap bg-neon-red text-black border-y-2 border-black ${className}`}>
             <motion.div
-                className="flex gap-8 py-2 font-bold font-mono tracking-wider text-sm uppercase items-center"
+                className="flex gap-8 py-2 font-bold font-mono tracking-wider text-xs uppercase items-center"
                 initial={{ x: 0 }}
                 animate={{ x: direction === "left" ? "-50%" : "50%" }}
                 transition={{

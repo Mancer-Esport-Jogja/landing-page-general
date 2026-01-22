@@ -31,7 +31,7 @@ export default function Navbar() {
                     </Link>
                     <Link
                         href="/signup"
-                        className="px-4 py-2 bg-neon-red text-deep-black font-bold text-xs uppercase tracking-wider hover:bg-white hover:scale-105 transition-all"
+                        className="px-4 py-2 bg-[#4ADE80] text-deep-black font-bold text-xs uppercase tracking-wider hover:bg-white hover:scale-105 transition-all"
                     >
                         Start Building
                     </Link>
