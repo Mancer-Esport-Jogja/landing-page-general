@@ -2,6 +2,7 @@
 
 @theme {
   --color-neon-red: #FF2E2E;
+  --color-neon-green: #4ADE80;
   --color-deep-black: #050505;
   --color-dim-gray: #1A1A1A;
 
@@ -16,6 +17,7 @@
 
 :root {
   --neon-red: #FF2E2E;
+  --neon-green: #4ADE80;
   --deep-black: #050505;
   --dim-gray: #1A1A1A;
 }
