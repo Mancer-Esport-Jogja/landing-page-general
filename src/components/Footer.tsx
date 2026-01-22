@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Terminal, Github, Twitter, Disc } from "lucide-react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ComputerTerminal01Icon, GithubIcon, NewTwitterIcon, DiscordIcon } from "@hugeicons/core-free-icons";
 
 export default function Footer() {
     return (
@@ -8,7 +9,7 @@ export default function Footer() {
                 <div className="grid md:grid-cols-4 gap-12 mb-20">
                     <div className="col-span-2">
                         <Link href="/" className="flex items-center gap-2 mb-6">
-                            <Terminal className="w-8 h-8 text-deep-black" />
+                            <HugeiconsIcon icon={ComputerTerminal01Icon} className="w-8 h-8 text-deep-black" />
                             <span className="font-pixel text-3xl tracking-tighter">ALPHABIT</span>
                         </Link>
                         <p className="font-medium max-w-sm mb-8">
@@ -17,13 +18,13 @@ export default function Footer() {
                         </p>
                         <div className="flex gap-4">
                             <a href="#" className="p-2 border-2 border-deep-black hover:bg-deep-black hover:text-neon-red transition-colors">
-                                <Github className="w-5 h-5" />
+                                <HugeiconsIcon icon={GithubIcon} className="w-5 h-5" />
                             </a>
                             <a href="#" className="p-2 border-2 border-deep-black hover:bg-deep-black hover:text-neon-red transition-colors">
-                                <Twitter className="w-5 h-5" />
+                                <HugeiconsIcon icon={NewTwitterIcon} className="w-5 h-5" />
                             </a>
                             <a href="#" className="p-2 border-2 border-deep-black hover:bg-deep-black hover:text-neon-red transition-colors">
-                                <Disc className="w-5 h-5" />
+                                <HugeiconsIcon icon={DiscordIcon} className="w-5 h-5" />
                             </a>
                         </div>
                     </div>

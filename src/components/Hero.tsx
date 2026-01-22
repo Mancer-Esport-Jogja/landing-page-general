@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowRight, Crosshair } from "lucide-react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ArrowRight01Icon, Target01Icon } from "@hugeicons/core-free-icons";
 import { motion } from "framer-motion";
 import { BinanceChart } from "./BinanceChart";
 
@@ -55,10 +56,10 @@ export default function Hero() {
                     >
                         <button className="relative px-8 py-4 bg-[#FF2E2E] text-black font-bold font-mono tracking-wider hover:translate-x-1 hover:-translate-y-1 transition-transform border border-[#FF2E2E] group">
                             <span className="absolute inset-0 border-2 border-black translate-x-1 translate-y-1 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform pointer-events-none"></span>
-                            <span className="flex items-center gap-2 uppercase font-pixel tracking-tighter">Enter Arcade <ArrowRight className="w-4 h-4" /></span>
+                            <span className="flex items-center gap-2 uppercase font-pixel tracking-tighter">Enter Arcade <HugeiconsIcon icon={ArrowRight01Icon} className="w-4 h-4" /></span>
                         </button>
                         <button className="px-8 py-4 border border-white/20 text-white font-bold font-mono tracking-wider hover:bg-white/5 transition-all flex items-center gap-2 group">
-                            <Crosshair className="w-4 h-4 text-gray-400 group-hover:text-neon-red transition-colors" />
+                            <HugeiconsIcon icon={Target01Icon} className="w-4 h-4 text-gray-400 group-hover:text-neon-red transition-colors" />
                             TUTORIAL
                         </button>
                     </motion.div>

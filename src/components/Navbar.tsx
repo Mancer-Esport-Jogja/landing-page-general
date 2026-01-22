@@ -1,12 +1,13 @@
 import Link from "next/link";
-import { Terminal } from "lucide-react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ComputerTerminal01Icon } from "@hugeicons/core-free-icons";
 
 export default function Navbar() {
     return (
         <nav className="fixed top-0 left-0 w-full z-50 border-b border-white/10 bg-deep-black/80 backdrop-blur-md">
             <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
                 <Link href="/" className="flex items-center gap-2 group">
-                    <Terminal className="w-6 h-6 text-neon-red group-hover:text-white transition-colors" />
+                    <HugeiconsIcon icon={ComputerTerminal01Icon} className="w-6 h-6 text-neon-red group-hover:text-white transition-colors" />
                     <span className="font-pixel text-xl tracking-tighter">ALPHABIT</span>
                 </Link>
 

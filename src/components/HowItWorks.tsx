@@ -1,14 +1,15 @@
 "use client";
 
 import { Section } from "./Section";
-import { ArrowRight, Wallet, Crosshair, Trophy } from "lucide-react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ArrowRight01Icon, Wallet01Icon, Target01Icon, MedalFirstPlaceIcon } from "@hugeicons/core-free-icons";
 
 const steps = [
     {
         id: "01",
         title: "CONNECT",
         desc: "Link your wallet to the Base Network. No registration required.",
-        icon: Wallet,
+        icon: Wallet01Icon,
         color: "text-blue-400",
         border: "border-blue-500"
     },
@@ -16,7 +17,7 @@ const steps = [
         id: "02",
         title: "TARGET",
         desc: "Predict the market direction. MOON for up, DOOM for down.",
-        icon: Crosshair,
+        icon: Target01Icon,
         color: "text-neon-red",
         border: "border-neon-red"
     },
@@ -24,7 +25,7 @@ const steps = [
         id: "03",
         title: "PROFIT",
         desc: "Win the trade, collect the yield, and climb the leaderboard.",
-        icon: Trophy,
+        icon: MedalFirstPlaceIcon,
         color: "text-yellow-400",
         border: "border-yellow-500"
     }
@@ -51,7 +52,7 @@ export default function HowItWorks() {
                     {steps.map((step, idx) => (
                         <div key={idx} className="relative z-10 bg-[#0A0A0A] p-6 border-2 border-white/10 hover:border-white/30 transition-all group hover:-translate-y-2">
                             <div className={`w-16 h-16 bg-black border-2 ${step.border} flex items-center justify-center mb-6 mx-auto shadow-[0_0_15px_rgba(0,0,0,0.5)] group-hover:scale-110 transition-transform`}>
-                                <step.icon className={`w-8 h-8 ${step.color}`} />
+                                <HugeiconsIcon icon={step.icon} className={`w-8 h-8 ${step.color}`} />
                             </div>
                             <div className="text-center">
                                 <div className="text-4xl font-pixel text-white/5 absolute top-4 right-4">{step.id}</div>
