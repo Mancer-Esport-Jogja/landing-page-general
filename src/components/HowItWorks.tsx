@@ -2,7 +2,7 @@
 
 import { Section } from "./Section";
 import { HugeiconsIcon } from "@hugeicons/react";
-import { ArrowRight01Icon, Wallet01Icon, Target01Icon, MedalFirstPlaceIcon } from "@hugeicons/core-free-icons";
+import { Wallet01Icon, Target01Icon, MedalFirstPlaceIcon } from "@hugeicons/core-free-icons";
 
 const steps = [
     {
